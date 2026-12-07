@@ -1,4 +1,14 @@
-# Time-Series Modelling Benchmark: Transformer Classification (FordA) and LSTM Forecasting (Jena Climate)
+<p align="center"><img src="assets/banner.svg" alt="TIMESERIES" width="100%"></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-a78bfa?style=for-the-badge&logo=python&logoColor=0b0d10&labelColor=14181d" alt="Python">
+  <img src="https://img.shields.io/badge/Keras-a78bfa?style=for-the-badge&logo=keras&logoColor=0b0d10&labelColor=14181d" alt="Keras">
+  <img src="https://img.shields.io/badge/TensorFlow-a78bfa?style=for-the-badge&logo=tensorflow&logoColor=0b0d10&labelColor=14181d" alt="TensorFlow">
+</p>
+
+<h3 align="center">Transformer classification on FordA and LSTM forecasting on Jena Climate.</h3>
+
+<p align="center"><img src="figures/lstm_improvements.png" alt="Results overview" width="80%"></p>
 
 This repo reproduces two official Keras time-series examples that are organized and benchmarked. The LSTM forecaster is improved with three controlled changes.
 
